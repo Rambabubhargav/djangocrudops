@@ -1,0 +1,1 @@
+web: gunicorn djangocrudops.wsgi:application
